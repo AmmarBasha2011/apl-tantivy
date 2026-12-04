@@ -1,0 +1,20 @@
+{
+  "name": "tantivy",
+  "package": "tantivy",
+  "version": "1.0.0",
+  "title": "مكتبة tantivy — مكتبة tantivy للغة APL للغة APL",
+  "description": "مكتبة tantivy للغة APL. كلمات عربية للغة APL تلف حزمة tantivy.",
+  "entry": "tantivy_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "tantivy"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "tantivy"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-tantivy"
+}
